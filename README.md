@@ -4,7 +4,7 @@
 
 ## ⚠️ Status
 
-As of Oct 14, 2026, I haven't worked on this recently - I will probably come back to this project eventually (and I might work on it today), however it is not currently in active development. 
+As of Oct 14, 2026, I haven't worked on this recently - I will probably come back to this project eventually, however it is not currently in active development. 
 
 ## General information
 
